@@ -1,0 +1,6 @@
+httpx
+pydantic
+google-cloud-bigquery
+pytest
+ruff
+dbt-bigquery
